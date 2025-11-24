@@ -1,0 +1,34 @@
+<!--Brewster Loomer-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strings</title>
+    <script src="strings.js"></script>
+    <link href ="forms.css" rel = "stylesheet">
+</head>
+<body>
+    <h1>Enter your information to proceed. </h1>
+    <br> 
+    
+    <form id="submit info" onsubmit = "return false" >
+        Name: <input type = "text" id = "userName"/><br> 
+        Number in party : <input type = "number" id = "partySize"/><br> 
+        Date of reservation: <input type = "date" id = "date"/><br> 
+        Reservation code: <input type = "password" id = "PW"/><br> 
+        Email : <input type = "email" id = "email"/><br> 
+        First name: <input type="text" id ="first"/><br>
+        Last name: <input type="text" id = "last"/><br>
+        Zipcode : <input type="number" id="zip" /><br>
+       
+
+        
+        <button type = "submit" id= "submitForm" onclick = "checkInput()">Submit</button>
+
+    </form>
+    <div id ="zipC">Zip must be 5 digits</div>
+    <div id ="results">Results</div>
+    <div id ="firstLast">name</div>
+</body>
+</html>
